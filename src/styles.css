@@ -1,0 +1,97 @@
+:root {
+  --bg: #0a0a0a;
+  --card: #1a1a1a;
+  --border: #333;
+  --text: #fff;
+  --muted: #9ca3af;
+  --primary: #1d9bf0;
+  --primary-glow: rgba(29, 155, 240, 0.3);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  min-height: 100vh;
+}
+
+#app { max-width: 1200px; margin: 0 auto; padding: 24px; }
+
+header {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 32px; padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+h1 { font-size: 24px; }
+
+nav { display: flex; gap: 16px; }
+nav a {
+  color: var(--muted); text-decoration: none;
+  padding: 8px 16px; border-radius: 8px;
+}
+nav a:hover { background: var(--card); color: var(--text); }
+
+.tabs { display: flex; gap: 8px; margin-bottom: 24px; }
+.tab {
+  padding: 10px 20px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+}
+.tab.active {
+  border-color: var(--primary);
+  background: rgba(29, 155, 240, 0.15);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.card-title { font-size: 18px; font-weight: 600; margin-bottom: 12px; }
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  background: #111;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px var(--primary-glow);
+}
+
+.btn {
+  padding: 10px 20px;
+  background: var(--primary);
+  border: none; border-radius: 8px;
+  color: white; font-weight: 600;
+  cursor: pointer;
+}
+.btn:hover { opacity: 0.9; }
+.btn-secondary { background: #333; }
+.btn-danger { background: #dc2626; }
+
+.item {
+  padding: 12px;
+  background: #111;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.item .content { flex: 1; margin-right: 16px; }
+.item .meta { color: var(--muted); font-size: 12px; }
+.item .actions { display: flex; gap: 8px; }
